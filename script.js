@@ -83,7 +83,7 @@ contactForm.addEventListener("submit", function(event) {
         return;
     }
 
-    const receiver = "your@email.com";
+    const receiver = "lalitbhati119@email.com";
 
     const subject = encodeURIComponent(
         "Portfolio Contact from " + name
